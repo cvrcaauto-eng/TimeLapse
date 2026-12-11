@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.TimeLapseDashCam" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>
